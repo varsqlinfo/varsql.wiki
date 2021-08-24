@@ -23,11 +23,11 @@
 * JAVA_HOME 확인
 
 # 실행방법
-1. [Releases](https://github.com/varsqlinfo/varsql-page/releases)에서 파일 다운로드 
+1. [실행파일 다운로드](https://github.com/varsqlinfo/varsql/releases/latest)에서 varsql-[최선버전].zip파일 다운로드 
 
 2. 압축 풀기.
 
-3. bin/ 폴더 밑에 -startup.bat , startup.sh 실행
+3. bin/ 폴더 밑에 -startup.bat 또는 startup.sh 실행
 
 4. 브라우저에서 http://localhost:12312/vsql
 
