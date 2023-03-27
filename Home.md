@@ -24,4 +24,4 @@
 * java 1.8 이상 설치 확인 
 * JAVA_HOME 확인
 
-[실행방법]https://github.com/varsqlinfo/varsql/wiki/Varsql-%EC%8B%A4%ED%96%89#%EC%8B%A4%ED%96%89%EB%B0%A9%EB%B2%95
+[실행방법](https://github.com/varsqlinfo/varsql/wiki/Varsql-%EC%8B%A4%ED%96%89#%EC%8B%A4%ED%96%89%EB%B0%A9%EB%B2%95)
