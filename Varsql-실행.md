@@ -4,10 +4,10 @@
 2. 압축 풀기.
 
 3. bin/ 폴더 이동 
- window 
-  startup.bat  실행
- linux 
-  startup.sh 실행
+ window  
+  startup.bat  실행  
+ linux  
+  startup.sh 실행  
 
 4. 브라우저에서 http://localhost:12312/vsql
 
