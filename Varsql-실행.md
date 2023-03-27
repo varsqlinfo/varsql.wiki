@@ -3,7 +3,7 @@
 
 2. 압축 풀기.
 
-3. bin/ 폴더 이동  
+3. bin/ 폴더 이동   
  - window  
   startup.bat  실행  
  - linux  
