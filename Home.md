@@ -24,15 +24,4 @@
 * java 1.8 이상 설치 확인 
 * JAVA_HOME 확인
 
-# 실행방법
-1. [실행파일 다운로드](https://github.com/varsqlinfo/varsql/releases/latest)에서 varsql-[최선버전].zip파일 다운로드 
-
-2. 압축 풀기.
-
-3. bin/ 폴더 밑에 -startup.bat 또는 startup.sh 실행
-
-4. 브라우저에서 http://localhost:12312/vsql
-
-5. 초기 관리자 id/pw id : varsqladmin pw : varsqladmin
-
-
+[실행방법]https://github.com/varsqlinfo/varsql/wiki/Varsql-%EC%8B%A4%ED%96%89#%EC%8B%A4%ED%96%89%EB%B0%A9%EB%B2%95
